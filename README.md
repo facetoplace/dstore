@@ -2,6 +2,8 @@
 
 **dAppStore** – the store for apps, games, and services that are distributed in a decentralized way.
 
+> Languages: [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
+
 # dStore Listings & Self-Hosted Setup
 
 Welcome!  
@@ -35,7 +37,7 @@ If you want to describe your project in detail and get a beautiful showcase page
 
 ## 🌐 Store / WebSite
 
-Visit dStore first instance: [dstore.one](https://dstore.one)
+Visit dStore first instance: [dstore.one](https://dstore.one)  
 [Launch own instance](http://dstore.one/self)
 
 ---
@@ -50,4 +52,17 @@ If you want to get in touch with us, write to [mail@dstore.one](mailto:mail@dsto
 
 Welcome contributions!  
 If you'd like to contribute or report a bug, feel free to open an issue or pull request here on GitHub, or email us at [mail@dstore.one](mailto:mail@dstore.one).  
-Your feedback helps us make world better, delivery good application for good people!
+Your feedback helps us make the world better and deliver good applications for good people!
+
+---
+
+## 📁 Repository layout
+
+| Path | Description |
+|------|-------------|
+| `views/dstore.html` | SPA storefront (single HTML source) |
+| `assets/` | PWA assets: `sw.js`, manifest, icons, vendor libs |
+| `docker/` | Self-hosted proxy — serves `dstore.html` on your domain |
+| `docs/` | Frontend notes |
+
+Self-hosted instance mirrors the UI and uses [dstore.one](https://dstore.one) for catalog data. See the [self-hosted guide](http://dstore.one/self) for setup.

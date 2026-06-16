@@ -1,1 +1,11 @@
 /.idea
+docker/package-lock.json
+/docker/node_modules
+
+# Local secrets and keys
+/dstore-server
+/node_modules
+-1775382754115.log
+/assets/icons
+/assets/img
+/assets/web/screen

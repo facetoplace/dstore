@@ -1,6 +1,7 @@
 require('dotenv').config();
 
 const express = require('express');
+const compression = require('compression');
 const fs = require('fs');
 const http = require('http');
 const https = require('https');
@@ -9,6 +10,7 @@ const axios = require('axios');
 const path = require('path');
 
 const app = express();
+app.use(compression());
 const httpPort = 80;
 const httpsPort = 443;
 const dstorePath = '/dstore';
