@@ -21,9 +21,11 @@ You can use this platform to publish your own projects, or discover something ne
 
 ## 🛠️ dStore Self-Hosted Guide
 
-[**How to connect and set up DStore (self-hosted), including domain (CNAME) configuration**](http://dstore.one/self)
+[**Self-hosted setup, custom domains (CNAME/A), and DNS TXT storefront config**](docs/self-hosted.md)
 
-Step-by-step instructions for deploying your own instance of dStore, or linking custom domains.
+Step-by-step instructions for deploying your own instance of dStore, linking a custom domain, and curating categories via DNS (`style`, `nav`, collections).
+
+Also available on the site: [dstore.one/self](https://dstore.one/self) · [fork.page](https://fork.page/0oxuo?lang)
 
 ---
 
@@ -38,7 +40,7 @@ If you want to describe your project in detail and get a beautiful showcase page
 ## 🌐 Store / WebSite
 
 Visit dStore first instance: [dstore.one](https://dstore.one)  
-[Launch own instance](http://dstore.one/self)
+[Launch own instance](docs/self-hosted.md) · [dstore.one/self](https://dstore.one/self)
 
 ---
 
@@ -63,6 +65,7 @@ Your feedback helps us make the world better and deliver good applications for g
 | `views/dstore.html` | SPA storefront (single HTML source) |
 | `assets/` | PWA assets: `sw.js`, manifest, icons, vendor libs |
 | `docker/` | Self-hosted proxy — serves `dstore.html` on your domain |
-| `docs/` | Frontend notes |
+| `docs/self-hosted.md` | Self-hosted + custom domain + DNS TXT parameters |
+| `docs/` | Other frontend notes |
 
-Self-hosted instance mirrors the UI and uses [dstore.one](https://dstore.one) for catalog data. See the [self-hosted guide](http://dstore.one/self) for setup.
+Self-hosted instance mirrors the UI and uses [dstore.one](https://dstore.one) for catalog data. See the [self-hosted guide](docs/self-hosted.md).
